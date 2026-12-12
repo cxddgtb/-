@@ -1,1 +1,1 @@
-hy2://e45c1654-9184-40c7-b68b-2929ce2a0a89@86.107.179.245:443?sni=cruises-cdn.travel-blogmir.blog#By
+hy2://96c05d38-f509-4968-8970-4a11918983ec@48.102.142.245:443/?hop_interval=10&sni=fi-reserv.alderfield.apruxdomain.xyz#🇫🇮
