@@ -1,1 +1,1 @@
-hy2://96c05d38-f509-4968-8970-4a11918983ec@48.102.142.245:443/?hop_interval=10&sni=fi-reserv.alderfield.apruxdomain.xyz#🇫🇮
+hy2://fce629d692a7b1ad71a17dae29d8b3c6@172.87.24.53:8443?insecure=1#Бесплатный
