@@ -1,1 +1,2 @@
 hy2://fce629d692a7b1ad71a17dae29d8b3c6@172.87.24.53:8443?insecure=1#Бесплатный
+hy2://2eb3f0d0-c59d-441d-8a62-566ed6367005@109.120.152.206:443?insecure=1&sni=ru-25-lz4j.new-wave-split.site#Бесплатный
