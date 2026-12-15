@@ -1,7 +1,6 @@
-hysteria2://https%3A%2F%2Fxship.best@starlink-ft.251313.xyz:443?insecure=1&sni=xship.top#Бесплатный
-hysteria2://gf1:gfhysteria2024@66.94.121.46:443?sni=vk.com#%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%2310
-hysteria2://fce629d692a7b1ad71a17dae29d8b3c6@172.87.24.53:8443?insecure=1&sni=hy2k2p.local#Бесплатный
-hysteria2://gf1%3Agfhysteria2024@5.129.235.85:443?insecure=1#%F0%9F%94%91%20015%20%F0%9F%87%B3%F0%9F%87%B1%20Bounty%20VPN%20%7C%20%40vless_bounty_bot
-hysteria2://gf1%3Agfhysteria2024@5.129.235.85:443?insecure=1&sni=google.com#🇸🇪
-hysteria2://92bf29cc-ee08-4c97-bf0b-b4dff41e5bd8@179.255.103.55:443?sni=n02.jinggai.online#🇳🇱
-hysteria2://cdfb74db-f288-4271-960d-6d31c4ef75cc@tomsk.gosgenarchive.com:8443/?security=tls&sni=tomsk.gosgenarchive.com&fp=safari&alpn=h3&obfs=salamander&obfs-password=x9KvL2mP4nC72H3w&fm=%7B%22udp%22%3A%5B%7B%22type%22%3A%22salamander%22%2C%22settings%22%3A%7B%22password%22%3A%22x9KvL2mP4nC72H3w%22%2C%22packetSize%22%3A%22512-1200%22%7D%7D%5D%2C%22quicParams%22%3A%7B%22debug%22%3Afalse%2C%22congestion%22%3A%22bbr%22%7D%7D#%F0%9F%93%B8%20Instagram%20%7C%20ig-top-2%20%7C%20SOURCE%3Arun_20261109T140331_03_list3
+hysteria2://rwVO2tnpoCt2wi77kOxpQdMa%2Fnr%2F3%2Fqy@64.83.0.161:443?insecure=1&sni=www.bing.com#%F0%9F%94%91%20097%20%F0%9F%87%BA%F0%9F%87%B8%20Bounty%20VPN%20%7C%20%40vless_bounty_bot
+hysteria2://gf1%3Agfhysteria2024@5.129.235.85:443?insecure=1&sni=5.129.235.85#%F0%9F%94%91%20017%20%F0%9F%87%B3%F0%9F%87%B1%20Bounty%20VPN%20%7C%20%40vless_bounty_bot
+hysteria2://02df03e3-3029-4c95-bffe-8f211b480672@edge.hankli1214.xyz:443/?sni=hank.hankli1214.xyz&obfs=salamander&obfs-password=MeJA9qgoYMH4UMunHowisrbd&upmbps=50&downmbps=500#By
+hysteria2://gf1%3Agfhysteria2024@5.129.235.85:443?sni=t.me&pinSHA256=bf2f114d1b943f2fd423745d05dbbdea284e2f58b31aa428c45c7775ca847db3#%5BOpenRay%5D%20%F0%9F%87%B3%F0%9F%87%B1NL-321
+hysteria2://gf1%3Agfhysteria2024@5.129.235.85:443?insecure=1&sni=google.com#%F0%9F%94%91%20048%20%F0%9F%87%B3%F0%9F%87%B1%20Bounty%20VPN%20%7C%20%40vless_bounty_bot
+hysteria2://gf1%3Agfhysteria2024@185.156.44.99:443?insecure=1&sni=whatsapp.com#🇨🇭
