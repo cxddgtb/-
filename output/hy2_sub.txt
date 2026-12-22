@@ -1,1 +1,1 @@
-hy2://HowdyHysteria2023w0W@51.15.19.206:8443?insecure=1&obfs=salamander&obfs-password=HysteriaHowdy&sni=hysteria.udpgw.co#By
+hy2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@dc1.evilnet.lat:443?sni=dc1.evilnet.lat&alpn=h3#%F0%9F%87%B3%F0%9F%87%B1%20%D0%9D%D0%B8%D0%B4%D0%B5%D1%80%D0%BB%D0%B0%D0%BD%D0%B4%D1%8B%20%E2%9B%84%20%F0%9F%8D%8A
