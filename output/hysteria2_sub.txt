@@ -1,9 +1,6 @@
-hysteria2://HowdyHysteria2023w0W@51.15.19.206:8443/?sni=vk.com&obfs=salamander&obfs-password=HysteriaHowdy&insecure=1#🇩🇪
 hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?sni=app.streamru30.net&alpn=h3#🇸🇬
-hysteria2://gf1%3Agfhysteria2024@185.156.44.99:443?insecure=1&sni=www.amazon.com#🇨🇭
-hysteria2://gf1%3Agfhysteria2024@5.129.235.85:443/?insecure=1&sni=vk.com#%F0%9F%94%91%20002%20%F0%9F%87%B3%F0%9F%87%B1%20Bounty%20VPN%20%7C%20%40vless_bounty_bot
-hysteria2://HowdyHysteria2023w0W@51.15.19.206:8443/?sni=t.me&obfs=salamander&obfs-password=HysteriaHowdy&insecure=1#🇩🇪
-hysteria2://gf1%3Agfhysteria2024@185.156.44.99:443?insecure=1&sni=speedtest.tinkoff.ru#🇨🇭
-hysteria2://9acefc01-f649-42f8-a09e-9d62414f140b@146.103.102.187:443?sni=docs.blog-forme.ru#🇳🇱
-hysteria2://gf1%3Agfhysteria2024@5.129.235.85:443?insecure=1#%F0%9F%94%91%20015%20%F0%9F%87%B3%F0%9F%87%B1%20Bounty%20VPN%20%7C%20%40vless_bounty_bot
-hysteria2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@31.58.118.183:443?insecure=1&sni=dc1.evilnet.lat#%F0%9F%94%91%20018%20%F0%9F%87%B3%F0%9F%87%B1%20Bounty%20VPN%20%7C%20%40vless_bounty_bot
+hysteria2://gf1%3Agfhysteria2024@5.129.235.85:443/?insecure=1&sni=vk.com#%F0%9F%87%B3%F0%9F%87%B1%20%D0%9D%D0%B8%D0%B4%D0%B5%D1%80%D0%BB%D0%B0%D0%BD%D0%B4%D1%8B%20%2318
+hysteria2://gf1%3Agfhysteria2024@5.129.235.85:443?sni=speedtest.tinkoff.ru&pinSHA256=bf2f114d1b943f2fd423745d05dbbdea284e2f58b31aa428c45c7775ca847db3#%5BOpenRay%5D%20%F0%9F%87%B3%F0%9F%87%B1NL-274
+hysteria2://gf1%3Agfhysteria2024@5.129.235.85:443?insecure=1&sni=speedtest.tinkoff.ru#%F0%9F%94%91%20006%20%F0%9F%87%B3%F0%9F%87%B1%20Bounty%20VPN%20%7C%20%40vless_bounty_bot
+hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?sni=app.streamru30.net&alpn=h3#Бесплатный
+hysteria2://usqmqUKJFIlCmvkCNSY64L3k@8.209.247.109:443?security=tls&sni=bing.com&alpn=h3&insecure=1#🇺🇸
