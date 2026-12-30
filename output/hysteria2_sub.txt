@@ -1,6 +1,1 @@
-hysteria2://4em6pSwp8V1an8JsuUmK@161.33.40.150:8443?sni=jp2v4.derekhuang.dpdns.org#JP
-hysteria2://gf1%3Agfhysteria2024@5.129.235.85:443?insecure=1&sni=www.linux.com#%F0%9F%94%91%20013%20%F0%9F%87%B3%F0%9F%87%B1%20Bounty%20VPN%20%7C%20%40vless_bounty_bot
-hysteria2://gf1%3Agfhysteria2024@5.129.235.85:443?insecure=1&sni=speedtest.tinkoff.ru#%F0%9F%94%91%20001%20%F0%9F%87%B3%F0%9F%87%B1%20Bounty%20VPN%20%7C%20%40vless_bounty_bot
-hysteria2://gf1%3Agfhysteria2024@185.156.44.99:443?insecure=1&sni=185.156.44.99#By
-hysteria2://gf1%3Agfhysteria2024@5.129.235.85:443/?insecure=1&sni=vk.com#%F0%9F%94%91%20002%20%F0%9F%87%B3%F0%9F%87%B1%20Bounty%20VPN%20%7C%20%40vless_bounty_bot
-hysteria2://gf1%3Agfhysteria2024@5.129.235.85:443?insecure=1&sni=speedtest.tinkoff.ru#%F0%9F%94%91%20037%20%F0%9F%87%B3%F0%9F%87%B1%20Bounty%20VPN%20%7C%20%40vless_bounty_bot
+hysteria2://gf1%3Agfhysteria2024@5.129.235.85:443?insecure=1&sni=www.linux.com#%F0%9F%94%91%20001%20%F0%9F%87%B3%F0%9F%87%B1%20Bounty%20VPN%20%7C%20%40vless_bounty_bot
